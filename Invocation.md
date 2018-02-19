@@ -1,3 +1,4 @@
+## General help
 ```
 usage: foxtrot.py [--help] --agent [AGENT] --tsigname [TSIGNAME] --tsigrdata
                   [TSIGRDATA] --nserver [NSERVER] --domain [DOMAIN]
@@ -86,43 +87,43 @@ optional arguments:
                         Check DNS record every (#)seconds (high), set to 0 if
                         only once
 ```
-
+## Examples of command line operation
 
 ```bash
 ============= Sending Data File==============
 Master: Sending data file
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info send --operation dfile --dfpath /tmp/datafile2
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info send --operation dfile --dfpath /tmp/datafile2
 Slave: Processing request
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info recv
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info recv
 ============= Sending OS Execution (file) ==============
 Master: Posting os exec() instructions
 >>>
 test
 <<<
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info send --operation ocmd --ofpath /tmp/os.cmd2
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info send --operation ocmd --ofpath /tmp/os.cmd2
 Slave: Processing request
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info recv
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info recv
 Master: Processing response
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info recv
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info recv
 ============= Sending OS Execution (command line) ==============
 Master: Posting os exec() instructions
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info send --operation ocmd --ocmd ps -ef | grep bash
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info send --operation ocmd --ocmd ps -ef | grep bash
 Slave: Showing raw record
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info agent --operation show
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info agent --operation show
 Slave: Peeking at request
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info agent --operation peek
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info agent --operation peek
 Slave: Processing request
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info recv
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info recv
 Master: Processing response
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info recv
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info recv
 Master: Peeking at response
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info agent --operation peek
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role slave --verbose info agent --operation peek
 ============= Misc ==============
 Master: Resetting agent's instructions
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info agent --operation reset
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info agent --operation reset
 Slave: Resetting agent's instructions
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info agent --operation reset
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info agent --operation reset
 Slave: Identifying myself
-foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata ../config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info agent --operation ident
+foxtrot.py --agent agent_195694e2 --tsigname test2 --tsigrdata config/tsig-test2.dat --nserver 138.68.234.147 --domain s3bucket.stream --role master --verbose info agent --operation ident
 
 ```
