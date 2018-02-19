@@ -1,4 +1,7 @@
 ## Powerdns
+
+
+PDNS sample [files](https://github.com/dsnezhkov/foxtrot/tree/master/deployment/pdns)
 `apt-get install pdns-server pdns-backend-sqlite3`
 
 ### With SQL backend
