@@ -1,4 +1,8 @@
+
+Two modes of operation: batch and interactive console
+
 ## General help
+
 ```
 usage: foxtrot.py [--help] --agent [AGENT] --tsigname [TSIGNAME] --tsigrdata
                   [TSIGRDATA] --nserver [NSERVER] --domain [DOMAIN]
@@ -87,6 +91,11 @@ optional arguments:
                         Check DNS record every (#)seconds (high), set to 0 if
                         only once
 ```
+
+## Examples of console
+![Console](https://github.com/dsnezhkov/foxtrot/blob/master/docs/console.png)
+
+
 ## Examples of command line operation
 
 ```bash
